@@ -6,6 +6,6 @@ Welcome to the Weekly_PixelartTutorials wiki!
 
 [像素画软件](https://github.com/pixel32/Weekly_PixelartTutorials/wiki/%E5%83%8F%E7%B4%A0%E7%94%BB%E8%BD%AF%E4%BB%B6)
 
-笨办法学像素画教程
+[笨办法学像素画教程](https://32comic.com/?s=%E7%AC%A8%E5%8A%9E%E6%B3%95)
 
 像素画游戏开发教程
